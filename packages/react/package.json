@@ -1,0 +1,64 @@
+{
+  "name": "@mgui/react",
+  "version": "0.1.0-alpha.0",
+  "description": "Morphing Generative UI for React — measure, LLM-generate variants, self-optimize with Thompson sampling",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/italoroldo/mgui.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://github.com/italoroldo/mgui#readme",
+  "bugs": {
+    "url": "https://github.com/italoroldo/mgui/issues"
+  },
+  "keywords": [
+    "react",
+    "generative-ui",
+    "conversion-optimization",
+    "ab-testing",
+    "multi-armed-bandit",
+    "thompson-sampling",
+    "llm",
+    "cro",
+    "landing-page"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@mgui/core": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": "^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "react": "^18.3.1",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.3"
+  }
+}

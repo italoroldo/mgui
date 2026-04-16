@@ -1,0 +1,54 @@
+{
+  "name": "@mgui/core",
+  "version": "0.1.0-alpha.0",
+  "description": "Morphing Generative UI — framework-agnostic core: types, bandits, event schemas, REST client",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/italoroldo/mgui.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/italoroldo/mgui#readme",
+  "bugs": {
+    "url": "https://github.com/italoroldo/mgui/issues"
+  },
+  "keywords": [
+    "generative-ui",
+    "conversion-optimization",
+    "ab-testing",
+    "multi-armed-bandit",
+    "thompson-sampling",
+    "llm",
+    "cro"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.3"
+  }
+}
